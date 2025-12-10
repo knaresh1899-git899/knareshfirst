@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+robot_tests/.venv/
+.venv/
+
+# Robot Framework results and screenshots
+robot_tests/results/
+robot_tests/log.html
+robot_tests/report.html
+robot_tests/output.xml
+robot_tests/selenium-screenshot-*.png
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Node artifacts (if any remain)
+node_modules/
+package-lock.json
+npm-debug.log
